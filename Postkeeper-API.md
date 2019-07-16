@@ -65,11 +65,11 @@ buyerAddress1|string|是|买方地址1|
 buyerAddress2|string|是|买方地址2|
 parcelNo|string|是|包裹编号|
 parcelDesc|string|是|包裹描述|
-length|double|是|包裹长度|
-width|double|是|包裹宽度|
-height|double|是|包裹高度|
-weight|double|是|包裹重量|
-volume|double|是|包裹体积|
+length|double|是|包裹长度,单位cm|
+width|double|是|包裹宽度,单位cm|
+height|double|是|包裹高度,单位cm|
+weight|double|是|包裹重量,单位kg|
+volume|double|是|包裹体积,单位cmb|
 itemCode|string|是|商品编码|
 itemName|string|是|商品名称|
 saleCurrency|string|是|销售币种|
@@ -78,11 +78,11 @@ declaredCurrency|string|是|报关币种|
 declaredNameCn|string|是|报关中文名称|
 declaredNameEn|string|是|报关英文名称|
 declaredValue|double|是|申报价值|
-length|double|是|商品长度|
-width|double|是|商品宽度|
-height|double|是|商品高度|
-volume|double|是|商品体积|
-weight|double|是|商品重量|
+length|double|是|商品长度,单位cm|
+width|double|是|商品宽度,单位cm|
+height|double|是|商品高度,单位cm|
+volume|double|是|商品体积,单位cbm|
+weight|double|是|商品重量,单位kg|
 qty|double|是|商品数量|
 
 参数示列：
@@ -385,5 +385,4 @@ label|string|是|标签
 {
 }
 ```
-
 
