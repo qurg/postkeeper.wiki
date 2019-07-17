@@ -217,7 +217,7 @@ data|string|是|返回数据||
 }
 ```
 
-三、打印面单接口（api.postorder.print）
+三、打印面单接口（api.postorder.getLabel）
 接口说明
 通过本接口，用户可以打印面单
 
@@ -225,7 +225,7 @@ data|string|是|返回数据||
 
 参数|类型|是否必填|说明|举例
 ---|----|------|---|---
-action|string|是|接口动作|默认为：api.postorder. print
+action|string|是|接口动作|默认为：api.postorder.getLabel
 appKey|string|是|用户名|
 format|string|是|格式|默认为：json
 language|string|是|语言|默认zh_CN
@@ -239,7 +239,7 @@ orderNo|string|是|订单号|
 参数示列：
 ```
 {
-  "action": "api.postorder.print",
+  "action": "api.postorder.getLabel",
   "appKey": "XXX",
   "format": "json",
   "language": "zh_CN",
