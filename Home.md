@@ -1,4 +1,4 @@
 账号管家对接文档
 
-[产品列表](https://github.com/qurg/postkeeper/wiki/Product-list)
-[对接技术文档](https://github.com/qurg/postkeeper/wiki/Postkeeper-API)
+* [产品列表](https://github.com/qurg/postkeeper/wiki/Product-list)
+* [对接技术文档](https://github.com/qurg/postkeeper/wiki/Postkeeper-API)
