@@ -18,7 +18,7 @@
 
 示例
 
-签名串 = `3956C49B4525EAF246B640C9A6F3CE6BactioncreateOutboundOrderappKey1378353828@qq.comdata{"address1":"1 StaffordCrt.","address2":"aaaaaaa","city":"Bayswater North","deliveryWayID":1000020,"eBayOrderID":"3298472983749823480","emailAddress":"abc@winit.com","insuranceTypeID":1000010,"phoneNum":"15900001111","productList"[{"eBayBuyerID":"PowerBuyerDEF456","eBayItemID":"34BayItemI34245","eBaySellerID":"PowerSellerABC123","eBayTransactionID":"2433ctionI234","productCode":"EA0000201","productNum":"1","specification":""}],"recipientName":"mingbao","region":"Victoria","repeatable":"N","sellerOrderNo":"PowerSellerABC123","state":"AU","warehouseID":1000001,"zipCode":"3153"}formatjsonplatformsignMethodmd5timestampversion1.03956C49B4525EAF246B640C9A6F3CE6B`
+签名串 = `ef9e659835e54d20b9b0aasdfc8276e4actionapi.postorder.createappKeywinitdata{"buyerAddress1":"add1","buyerAddress2":"add2","buyerCity":"City of industry","buyerCountry":"US","buyerEmail":"test@test.com","buyerHouseNo":"","buyerName":"test","buyerPhone":"0231234111","buyerPostcode":"91748","buyerState":"CA","customerOrderNo":"Test0000013","parcels":[{"height":2,"length":10,"parcelDesc":"pacel 004","parcelItems":[{"declaredCurrency":"USD","declaredNameCn":"sfefe","declaredNameEn":"test item","declaredValue":10,"height":10,"itemCode":"TT0001","itemName":"test item 0001","length":10,"qty":1,"saleCurrency":"USD","salePrice":12,"volume":0.0001,"weight":0.004,"width":8}],"parcelNo":"010","volume":0.0001,"weight":114,"width":8}],"productCode":"P2019052600000001","warehouseCode":"USKY3"}formatjsonplatformOnline SellersignMethodmd5timestampThu Aug 01 18:55:46 CST 2019version1.0ef9e659835e54d20b9b0aasdfc8276e4`
 
 2. 生成签名
 对以上拼接后的签名串进行MD5运算，并转换成大写的32位签名。
