@@ -69,7 +69,7 @@ length|double|是|包裹长度|单位cm
 width|double|是|包裹宽度|单位cm
 height|double|是|包裹高度|单位cm
 weight|double|是|包裹重量|单位kg
-volume|double|是|包裹体积|单位cmb
+volume|double|是|包裹体积|单位CBM
 itemCode|string|是|商品编码|
 itemName|string|是|商品名称|
 saleCurrency|string|是|销售币种|
