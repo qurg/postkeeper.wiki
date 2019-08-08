@@ -1,4 +1,3 @@
-# 账号管家API对接文档
 对接流程描述
 1. 签约完成后，由客服提供账号和token.
 2. 使用：HTTP协议，JSON数据格式。http请求头（header）设置：Content-Type: application/json 
