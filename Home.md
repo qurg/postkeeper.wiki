@@ -2,4 +2,4 @@
 
 * [产品列表](https://github.com/qurg/postkeeper/wiki/产品列表)
 * [对接技术文档](https://github.com/qurg/postkeeper/wiki/API对接文档)
-* [对接注意问题](https://github.com/qurg/postkeeper/wiki/error)
+* [对接注意问题](https://github.com/qurg/postkeeper/wiki/注意问题)
