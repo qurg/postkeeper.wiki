@@ -29,6 +29,10 @@
 <br>测试环境URL     http://sandbox.postkeeper.zhengfx.com/postkeeper/api/service
 <br>正式环境URL     http://postkeeper.zhengfx.com/postkeeper/api/service
 
+测试用户名:test
+测试密码:test2019
+测试token: 87ae42f6b7e049baa70c8129b541d389
+
 验证方式	Token,md5
 格式	json
 字符编码	UTF-8
