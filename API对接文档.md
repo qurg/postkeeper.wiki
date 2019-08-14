@@ -30,13 +30,13 @@
 <br>正式环境URL     http://postkeeper.zhengfx.com/postkeeper/api/service
 
 测试用户名:test
-测试密码:test2019
-测试token: 87ae42f6b7e049baa70c8129b541d389
+<br>测试密码:test2019
+<br>测试token: 87ae42f6b7e049baa70c8129b541d389
 
 验证方式	Token,md5
-格式	json
-字符编码	UTF-8
-请求方式	http
+<br>格式	json
+<br>字符编码	UTF-8
+<br>请求方式	http
 
 一、创建订单接口（api.postorder.create）
 接口说明
