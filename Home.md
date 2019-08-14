@@ -1,5 +1,5 @@
 请在对接前，优先阅读**对接注意问题** ，会节省您的调试时间。
 
-* [产品列表](https://github.com/qurg/postkeeper/wiki/Product-list)
+* [产品列表](https://github.com/qurg/postkeeper/wiki/产品列表)
 * [对接技术文档](https://github.com/qurg/postkeeper/wiki/API对接文档)
 * [对接注意问题](https://github.com/qurg/postkeeper/wiki/error)
