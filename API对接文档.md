@@ -26,9 +26,9 @@
 备注：以下所有接口中的sign字段按照此方法生成。
 
 *请求说明*
-测试环境URL     http://sandbox.postkeeper.zhengfx.com/postkeeper/api/service
+<br>测试环境URL     http://sandbox.postkeeper.zhengfx.com/postkeeper/api/service
+<br>正式环境URL     http://postkeeper.zhengfx.com/postkeeper/api/service
 
-正式环境URL     http://postkeeper.zhengfx.com/postkeeper/api/service
 验证方式	Token,md5
 格式	json
 字符编码	UTF-8
