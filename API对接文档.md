@@ -99,13 +99,13 @@ qty|double|是|商品数量|
   "language": "zh_CN",
   "platform": "FS",
   "signMethod": "md5",
-  "sign": "B2E8A93EFC1D8E39467415A017CC1ADA",
-  "timestamp": "2019-07-07 01:55:46",
+  "sign": "CD90A7E7959869217DF4F04BF26962C1",
+  "timestamp": "2019-08-14 23:07:46",
   "version": "1.0",
   "data": {
     "customerOrderNo": "Test0000013",
-    "productCode": "P2019052600000001",
-    "warehouseCode": "ZFX_US_LA",
+    "productCode": "P2019080100000004",
+    "warehouseCode": "ZFX_US_KY",
     "buyerName": "test",
     "buyerPhone": "0231234111",
     "buyerEmail": "test@test.com",
@@ -123,7 +123,7 @@ qty|double|是|商品数量|
         "length": 10,
         "width": 8,
         "height": 2,
-        "weight": 114,
+        "weight": 0.114,
         "volume": 0.0001,
         "parcelItems": [
           {
@@ -192,16 +192,16 @@ orderNo|string|是|订单号|
 ```
 {
   "action": "api.postorder.getLabel",
-  "appKey": "XXX",
+  "appKey": "test",
   "format": "json",
   "language": "zh_CN",
-  "platform": "ECPP",
+  "platform": "FS",
   "signMethod": "md5",
-  "sign": "string",
-  "timestamp": "2019-05-16 13:07:46",
+  "sign": "0EC193440CE649DE09EF32E7AC01CB34",
+  "timestamp": "2019-08-14 22:59:46",
   "version": "1.0",
   "data": {
-    "orderNo": "PO2019062100000020"
+    "orderNo": "PO19081400000715"
   }
 }
 ```
@@ -360,17 +360,17 @@ orderNo|string|是|订单号|
 参数示列：
 ```
 {
-    "action": "api.postorder.cancel",
-	"appKey": "zfx",
-	"format": "json",
-	"language": "zh_CN",
-	"platform": "ECPP",
-	"sighMethod": "md5",
-	"sign": "string",
-	"timestamp": "2019-05-16 13:07:46",
-	"version": "1.0",
-	"data": {
-		 "orderNo":"PO2019062100000019"
+  "action": "api.postorder.cancel",
+  "appKey": "test",
+  "format": "json",
+  "language": "zh_CN",
+  "platform": "FS",
+  "signMethod": "md5",
+  "sign": "85E23DA6A0A7B8D97B969F0CDD499F45",
+  "timestamp": "2019-08-14 23:07:46",
+  "version": "1.0",
+  "data": {
+		 "orderNo":"PO19081400000716"
 	}
 }
 ```
