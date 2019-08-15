@@ -32,6 +32,7 @@
 测试用户名:test
 <br>测试密码:test2019
 <br>测试token: 87ae42f6b7e049baa70c8129b541d389
+<br>测试仓库：ZFX_US_KY
 
 验证方式	Token,md5
 <br>格式	json
