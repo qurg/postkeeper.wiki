@@ -13,7 +13,7 @@
 签名串 = token + action + actionValue + appKey + appKeyValue + data + dataValue + format + formatValue + platform + platformValue + signMethod + signMethodValue + timestamp + timestampValue + version + versionValue + token
 
 *特别说明*：生成签名时需要注意一下几点：
-签名时参数必须按字母顺序从小到大排序（字典序）；
+* 签名时参数必须按字母顺序从小到大排序（字典序）；
 * 如果参数的值为空不参与签名，如JAVA中参数值为null的，不会参与签名（"" 与 '' 认      为非空，需要参与签名）；
 * 参数名区分大小写；
 * 在向系统发送HTTP请求时必须使用正确的编码格式（默认UTF-8）
