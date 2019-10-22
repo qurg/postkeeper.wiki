@@ -62,7 +62,7 @@ version|string|是|版本号|默认为：1.0
 customerOrderNo|string|是|客户订单号|
 productCode|string|是|产品编码|
 warehouseCode|string|是|仓库编码|
-outWhTime|string|是|发货时间|默认为当前时间；格式:年-月-日 时:分:秒
+outWhTime|string|否|发货时间|默认为空（仅个别产品支持指定发货时间）；格式:年-月-日 时:分:秒
 buyerName|string|是|买方姓名|
 buyerPhone|string|是|买方手机号码|
 buyerEmail|string|是|买方邮箱|
