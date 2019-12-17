@@ -54,7 +54,7 @@ action|string|是|接口动作|默认为：api.postorder.create
 appKey|string|是|用户名|	
 format|string|是|格式|默认为：json
 language|string|是|语言|默认zh_CN
-platform|string|是|平台	
+platform|string|是|平台|用户自定义名称，用于API报文识别
 signMethod|string|是|加密方式|默认为：md5
 sign|string|是|签名|
 timestamp|string|是|时间戳|默认为当前时间；格式:年-月-日 时:分:秒
