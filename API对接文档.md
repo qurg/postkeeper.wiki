@@ -255,7 +255,9 @@ signMethod|string|是|加密方式|默认为：md5
 sign|string|是|签名|
 timestamp|string|是|时间戳|默认为当前时间；格式:年-月-日 时:分:秒
 version|string|是|版本号|默认为：1.0
+customerDeliveryNo|string|是|批次号|用户自定义
 orderNos|string|是|订单号|确认发货的订单号
+deliveryTime|string|是|发货时间|默认为当前时间；格式:年-月-日 时:分:秒
 
 参数示列：
 ```
